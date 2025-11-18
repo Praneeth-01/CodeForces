@@ -1,0 +1,20 @@
+# Ignore everything by default
+*
+
+# Don't ignore directories so we can re-include files inside them
+!*/
+
+# Keep this .gitignore file tracked
+!.gitignore
+
+# Allow C++ source files in the repo root
+!*.cpp
+
+# Allow C++ source files in any subdirectory
+!**/*.cpp
+
+# Optional: explicitly ignore build artifacts
+*.o
+*.obj
+*.exe
+*.out
